@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Orbit Dodge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <h1>Ringbound</h1>
+      <div class="hud">
+        <div>Score: <span id="score">0</span></div>
+        <div>Best: <span id="best">0</span></div>
+        <div>Lives: <span id="lives">3</span></div>
+      </div>
+    </header>
+
+    <main class="main">
+      <canvas id="game" width="900" height="520" aria-label="game canvas"></canvas>
+
+      <section class="panel">
+        <h2>How to play</h2>
+        <ul>
+          <li><b>Move</b>: A/D or ←/→</li>
+          <li><b>Dash</b>: Space (short cooldown)</li>
+          <li><b>Goal</b>: Avoid incoming shards</li>
+        </ul>
+
+        <div class="buttons">
+          <button id="btnStart">Start</button>
+          <button id="btnRestart" disabled>Restart</button>
+          <button id="btnMute">Mute: Off</button>
+        </div>
+
+        <p class="tip" id="tip">
+          Stay near the edge to react faster. Dashing through gaps helps.
+        </p>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <small>Made with HTML/CSS/JS. Sounds are generated (no external files).</small>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
